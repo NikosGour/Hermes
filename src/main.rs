@@ -1,4 +1,4 @@
-use tracing::info;
+use tracing::{debug, info};
 
 mod utils;
 use crate::utils::init_logging;
@@ -34,7 +34,7 @@ impl Render for HelloWorld {
 
 fn main() {
     init_logging();
-    info!("Hello world");
+    debug!("Hello world");
     application().with_assets(assets::Assets).run(|cx| {
         init(cx);
 
