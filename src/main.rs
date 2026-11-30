@@ -40,5 +40,8 @@ fn main() {
 
         open_window(WindowOptions::default(), cx, |_, cx| cx.new(|_| HelloWorld))
             .expect("Failed to open window");
+
+        #[cfg(feature = "devtools")]
+        gpui_devtools::init(cx);
     });
 }
