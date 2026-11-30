@@ -4,3 +4,9 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+#tokio = { version = "1.54.1", features = ["full"] }
+gpui-kit = { version = "0.11.0" }
+serde = { version = "1.0.229", features = ["default", "derive"] }
+tracing = { version = "0.1.44", features = ["default"] }
+tracing-subscriber = { version = "0.3.23", features = ["env-filter", "json"] }
+thiserror = { version = "2.0.21", features = ["default"] }
