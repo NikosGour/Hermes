@@ -1,0 +1,22 @@
+import { Button, VerticalBox } from "std-widgets.slint";
+export component AppWindow inherits Window {
+    maximized: true;
+    in-out property <int> counter: 12;
+    callback request-increase-value();
+
+    VerticalBox {
+
+        Button {
+            text: "Increase value";
+            clicked => {
+                root.request-increase-value();
+            }
+        }
+
+        Text {
+            horizontal-alignment: TextHorizontalAlignment.center;
+            text: "Counter: \{root.counter}";
+            vertical-alignment: TextVerticalAlignment.center;
+        }
+    }
+}

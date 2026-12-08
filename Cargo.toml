@@ -3,15 +3,17 @@ name = "Hermes"
 version = "0.1.0"
 edition = "2024"
 
-[features]
-devtools = ["dep:gpui-devtools", "gpui/inspector"]
+[build-dependencies]
+slint-build = "1.19.0"
 
 [dependencies]
 #tokio = { version = "1.54.1", features = ["full"] }
-gpui-kit = { version = "0.11.0" }
-gpui = { package = "gpui-pre", version = "0.3" }
-gpui-devtools = { version = "0.6.0", optional = true }
+slint = "1.19.0"
 serde = { version = "1.0.229", features = ["default", "derive"] }
 tracing = { version = "0.1.44", features = ["default"] }
 tracing-subscriber = { version = "0.3.23", features = ["env-filter", "json"] }
 thiserror = { version = "2.0.21", features = ["default"] }
+
+[profile.release]
+codegen-units = 1
+lto = true
