@@ -1,4 +1,9 @@
 {
   "edition": "1.19",
-  "main": "src/ui/app-window.slint"
+  "main": "src/ui/app-window.slint",
+  "library-paths": {
+    "kit": "target/slint-editor/vendor/slint-kit-slint/ui/slint-project.json",
+    "kit-icons": "target/slint-editor/vendor/slint-kit-slint/ui/icons/lucide",
+    "kit-fonts": "target/slint-editor/vendor/slint-kit-slint/ui/fonts"
+  }
 }

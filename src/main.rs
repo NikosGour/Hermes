@@ -9,6 +9,7 @@ slint::include_modules!();
 fn main() -> Result<(), Box<dyn Error>> {
     init_logging();
     let ui = AppWindow::new()?;
+    slint_kit::install(&ui);
 
     ui.show()?;
     Ok(slint::run_event_loop()?)
