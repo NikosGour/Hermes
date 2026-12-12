@@ -5,5 +5,6 @@
 `cargo run`
 
 ## Develop
-1. `cargo vendor --locked target/slint-editor/vendor`
-2. `cargo build`
+1. `cargo build`
+2. `cargo vendor --locked target/slint-editor/vendor`
+3. `cargo check`
