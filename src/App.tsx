@@ -1,6 +1,6 @@
 import {useState} from "react";
 import reactLogo from "./assets/react.svg";
-import {commands} from "./bindings.ts";
+import {commands} from "@/bindings";
 import "./App.css";
 
 function App() {
