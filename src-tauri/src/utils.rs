@@ -29,5 +29,8 @@ impl ColoredFieldFormatter {
 }
 
 pub fn init_logging() {
-    tracing_subscriber::fmt().with_env_filter("info,Hermes=debug").fmt_fields(ColoredFieldFormatter::formatter()).init();
+    tracing_subscriber::fmt()
+        .with_env_filter("info,Hermes=debug")
+        .fmt_fields(ColoredFieldFormatter::formatter())
+        .init();
 }
