@@ -1,6 +1,8 @@
 import {useState} from "react";
 import {commands} from "@/bindings";
 import "./App.css";
+import {Button} from "@/components/ui/button.tsx";
+import {Input} from "@/components/ui/input.tsx";
 
 function App() {
     const [greetMsg, setGreetMsg] = useState("");
@@ -23,12 +25,12 @@ function App() {
                     greet();
                 }}
             >
-                <input
+                <Input
                     id="greet-input"
                     onChange={(e) => setName(e.currentTarget.value)}
                     placeholder="Enter a name..."
                 />
-                <button type="submit">Greet</button>
+                <Button type="submit" onClick={() => console.log("nikos")}>Greet</Button>
             </form>
             <p>{greetMsg}</p>
         </main>
