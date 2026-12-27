@@ -1,4 +1,5 @@
 import {
+    Button,
     Input,
     ResizableHandle,
     ResizablePanel,
@@ -10,8 +11,10 @@ import Sidebar from "./Sidebar";
 import {Flex, FlexCol} from "@/components";
 import RequestParams from "@/pages/MainView/RequestParams.tsx";
 import RequestOutput from "@/pages/MainView/RequestOutput.tsx";
+import {useTranslation} from "react-i18next";
 
 const MainView = () => {
+    const {t} = useTranslation()
     return (
         <SidebarProvider defaultOpen={true}>
             <Sidebar/>
@@ -19,6 +22,7 @@ const MainView = () => {
                 <Flex>
                     <SidebarTrigger/>
                     <Input/>
+                    <Button onClick={() => console.log("nikos")}>{t("request.send_button")}</Button>
                 </Flex>
                 <ResizablePanelGroup orientation="vertical">
                     <ResizablePanel><RequestParams/></ResizablePanel>
