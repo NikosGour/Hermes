@@ -13,7 +13,7 @@ dist
 dist-ssr
 *.local
 
-src/bindings.ts
+src/lib/bindings.ts
 
 # Editor directories and files
 .vscode/*

@@ -22,7 +22,7 @@ pub fn run() {
     specta_builder
         .export(
             specta_typescript::Typescript::default(),
-            "../src/bindings.ts",
+            "../src/lib/bindings.ts",
         )
         .expect("Failed to export TypeScript bindings");
     tauri::Builder::default()
