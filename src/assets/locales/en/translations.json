@@ -8,5 +8,12 @@
       "headers": "Headers",
       "auth": "Authorization"
     }
+  },
+  "response": {
+    "tabs": {
+      "body": "Body",
+      "headers": "Headers",
+      "cookies": "Cookies"
+    }
   }
 }
