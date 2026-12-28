@@ -1,6 +1,12 @@
 {
   "request": {
     "send_button": "Send",
-    "send_button_cancel": "Cancel"
+    "send_button_cancel": "Cancel",
+    "tabs": {
+      "params": "Parameters",
+      "body": "Body",
+      "headers": "Headers",
+      "auth": "Authorization"
+    }
   }
 }

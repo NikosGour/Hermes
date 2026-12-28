@@ -30,4 +30,5 @@ export {
     useSidebar
 } from "./sidebar"
 export {Skeleton} from "./skeleton"
+export { Tabs, TabsList, TabsTrigger, TabsContent, tabsListVariants } from "./tabs"
 export {Tooltip} from "./tooltip"

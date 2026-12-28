@@ -18,16 +18,16 @@ const MainView = () => {
     return (
         <SidebarProvider defaultOpen={true}>
             <Sidebar/>
-            <FlexCol className="w-full">
-                <Flex>
-                    <SidebarTrigger/>
+            <FlexCol className="w-full gap-2">
+                <Flex className="justify-between items-center gap-2 px-2 py-1 w-full">
+                    <SidebarTrigger className="size-auto"/>
                     <Input/>
                     <Button onClick={() => console.log("nikos")}>{t("request.send_button")}</Button>
                 </Flex>
                 <ResizablePanelGroup orientation="vertical">
-                    <ResizablePanel><RequestParams/></ResizablePanel>
+                    <ResizablePanel className="ps-1"><RequestParams/></ResizablePanel>
                     <ResizableHandle/>
-                    <ResizablePanel><RequestOutput/></ResizablePanel>
+                    <ResizablePanel className="ps-1"><RequestOutput/></ResizablePanel>
                 </ResizablePanelGroup>
             </FlexCol>
         </SidebarProvider>
