@@ -9,7 +9,7 @@ import {
 } from "@/components/ui";
 import Sidebar from "./Sidebar";
 import {Flex, FlexCol} from "@/components";
-import RequestParams from "@/pages/MainView/RequestParams.tsx";
+import RequestVariables from "@/pages/MainView/RequestVariables.tsx";
 import RequestOutput from "@/pages/MainView/RequestOutput.tsx";
 import {useTranslation} from "react-i18next";
 
@@ -25,7 +25,7 @@ const MainView = () => {
                     <Button onClick={() => console.log("nikos")}>{t("request.send_button")}</Button>
                 </Flex>
                 <ResizablePanelGroup orientation="vertical">
-                    <ResizablePanel className="ps-1"><RequestParams/></ResizablePanel>
+                    <ResizablePanel className="ps-1"><RequestVariables/></ResizablePanel>
                     <ResizableHandle/>
                     <ResizablePanel className="ps-1"><RequestOutput/></ResizablePanel>
                 </ResizablePanelGroup>

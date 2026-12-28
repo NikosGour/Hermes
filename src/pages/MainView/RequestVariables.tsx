@@ -8,7 +8,7 @@ enum TabValues {
     PARAMS = "params",
 }
 
-const RequestParams = () => {
+const RequestVariables = () => {
     const {t} = useTranslation();
     return (
         <>
@@ -28,4 +28,4 @@ const RequestParams = () => {
     );
 };
 
-export default RequestParams;
+export default RequestVariables;
